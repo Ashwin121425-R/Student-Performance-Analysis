@@ -43,6 +43,14 @@ Used to understand the distribution of student academic results.
 - Data visualization using Matplotlib.
 - Interpretation of academic performance data.
 ## Conclusion
+
+## Project Outputs
+### Student Performance Bar Chart
+![Student Performance](outputs/student_performance.png)
+### Subject-wise Performance Bar Chart
+![Subject Performance](outputs/subject_performance.png)
+### Result Distribution Pie Chart
+![Result Distribution](outputs/result_distribution.png)
 This project demonstrates how Python can transform raw student data into understandable visualizations and meaningful academic insights.
 ## Author
 
